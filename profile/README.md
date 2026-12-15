@@ -15,7 +15,7 @@ _Public repositories in the forjd GitHub organisation. Updated automatically._
 | --- | --- | --- | ---: | --- |
 | [agenthint](https://github.com/forjd/agenthint) | Detect AI agent runtimes so CLIs can choose agent-friendly output | Rust | 8 | 13 Dec 2026 |
 | [trending-repos](https://github.com/forjd/trending-repos) | A Cloudflare Worker that scrapes GitHub trending every 4 hours and tracks how many days each repo has trended | TypeScript | 2 | 11 Dec 2026 |
-| [better-writing](https://github.com/forjd/better-writing) | An agent skill for prose that sounds clear, specific, and human. | Python | 67 | 10 Dec 2026 |
+| [better-writing](https://github.com/forjd/better-writing) | An agent skill for prose that sounds clear, specific, and human. | Python | 68 | 10 Dec 2026 |
 | [nextwatch](https://github.com/forjd/nextwatch) | Personal movie and TV recommendation engine built on a local copy of TMDB: content similarity, collaborative filtering and a learned ranker. | Python | 1 | 01 Dec 2026 |
 | [licenses-cli](https://github.com/forjd/licenses-cli) | Write MIT, Apache-2.0, GPL and other LICENSE files from one dependency-free binary for macOS, Linux and Windows. | Go | 2 | 01 Dec 2026 |
 | [browse](https://github.com/forjd/browse) | Browser automation CLI for AI agents and QA: Playwright with stealth, run behind a persistent daemon. _(archived)_ | TypeScript | 13 | 26 Sept 2026 |
@@ -26,7 +26,7 @@ _Public repositories in the forjd GitHub organisation. Updated automatically._
 | [agentprov](https://github.com/forjd/agentprov) | Signed, tamper-evident provenance records for AI agent runs | Rust | 1 | 19 Jun 2026 |
 | [film-chef](https://github.com/forjd/film-chef) | Native macOS film-emulation photo editor built with SwiftUI and Core Image, driven by editable JSON recipes. | Swift | 5 | 16 Jun 2026 |
 | [tilezo](https://github.com/forjd/tilezo) | A Bun and TypeScript multiplayer prototype for isometric social rooms. | TypeScript | 1 | 15 Jun 2026 |
-| [openmp-rust-capi](https://github.com/forjd/openmp-rust-capi) | Rust native component example for open.mp using the official C API, Zig cross-compilation, and an end-to-end server smoke test. | Rust | 1 | 13 Jun 2026 |
+| [openmp-rust-capi](https://github.com/forjd/openmp-rust-capi) | Rust native component example for open.mp using the official C API, Zig cross-compilation, and an end-to-end server smoke test. | Rust | 2 | 13 Jun 2026 |
 | [filmlook](https://github.com/forjd/filmlook) | Rust film-emulation engine with a Tauri desktop app, deterministic CLI, and data-driven JSON recipes. | Rust | 5 | 01 Jun 2026 |
 | [forjd-pi](https://github.com/forjd/forjd-pi) | Package set for the pi coding agent: a Git diff sidebar plus bundled subagent, todo and ask-user-question extensions. | TypeScript | 1 | 25 May 2026 |
 | [runtrail](https://github.com/forjd/runtrail) | Portable event trails for agentic dev workflows: commands, repo diffs, browser QA, CI failures, and repair prompts. | Rust | 2 | 24 May 2026 |
